@@ -3,10 +3,10 @@ import { Link } from "react-router-dom";
 import CountUp from "react-countup";
 import { projects } from "../data/project";
 import { FaUsers, FaAward, FaHandshake, FaSmile } from "react-icons/fa";
-import { FiMapPin, FiPhoneCall, FiMail } from "react-icons/fi";
+import { FiMapPin, FiMail } from "react-icons/fi";
 import DevelopmentProcess from "./DevelopmentProcess";
 import OurPartners from "../components/OurPartners";
-import FAQ from "./Faq";
+import FAQ from "./FAQ";
 import WebAppDevelopment from "./WebAppDevelopment";
 import OurServices from "./OurServices";
 import About from "../assets/about1.jfif"
@@ -448,41 +448,7 @@ export default function Home() {
                                     </h4>
 
                                     <p className="text-black text-sm mt-1 leading-relaxed">
-                                        B 108, 1st Floor, Office No. 2nd, Sector 63, Noida - 201301
-                                    </p>
-                                </div>
-                            </div>
-
-                            {/* Phone */}
-
-                            <div className="flex gap-4 sm:gap-5">
-                                <div className="w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center rounded-xl bg-[#a8d97c]/40 text-black shrink-0">
-                                    <FiPhoneCall size={20} />
-                                </div>
-
-                                <div>
-                                    <h4 className="font-semibold text-black text-md sm:text-base">
-                                        Call Us
-                                    </h4>
-
-                                    <p className="text-black text-sm mt-1 leading-relaxed">
-
-                                        <a href="tel:+918505837801">
-                                            +91 85058 37801
-                                        </a>
-
-                                        <a href="tel:+9101204545733"
-                                            className="block transition"
-                                        >
-                                            +91 01204545733
-                                        </a>
-
-                                        <a href="tel:+13108072867"
-                                            className="block transition"
-                                        >
-                                            +1 (310) 807-2867
-                                        </a>
-
+                                        123 Market Street, Suite 400, San Francisco, CA 94105, USA
                                     </p>
                                 </div>
                             </div>

@@ -6,7 +6,7 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 import Banner from "../../assets/services/Web-designing-banner.jpg";
-import WebDesign1 from "../../assets/services/web-designing.jpg";
+import WebDesign1 from "../../assets/services/Web-designing.jpg";
 
 gsap.registerPlugin(ScrollTrigger);
 

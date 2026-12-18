@@ -15,11 +15,11 @@ import {
     FaMinus
 } from "react-icons/fa";
 
-import HeroImg from "../../../assets/market/educationSEO/banner.jpg";
-import SeoImg from "../../../assets/market/educationSEO/img1.jpg";
-import LocalImg from "../../../assets/market/educationSEO/img2.jpg";
-import Dominate from "../../../assets/market/educationSEO/img3.jpg";
-import OrdersImg2 from "../../../assets/market/educationSEO/img4.jpg";
+import HeroImg from "../../../assets/market/educationSeo/banner.jpg";
+import SeoImg from "../../../assets/market/educationSeo/img1.jpg";
+import LocalImg from "../../../assets/market/educationSeo/img2.jpg";
+import Dominate from "../../../assets/market/educationSeo/img3.jpg";
+import OrdersImg2 from "../../../assets/market/educationSeo/img4.jpg";
 
 export default function EducationSEO() {
     const [openIndex, setOpenIndex] = useState(0);
@@ -1198,4 +1198,4 @@ export default function EducationSEO() {
 
         </div>
     );
-}
+}

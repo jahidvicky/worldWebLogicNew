@@ -1,109 +1,119 @@
+import hotelImg from "../assets/market/hospitalitySeo/img1.avif";
+import clinicImg from "../assets/market/healthseo/img1.avif";
+import homeServicesImg from "../assets/market/automobileHome/technician-working.avif";
+import furnitureImg from "../assets/market/automobileHome/furniture.avif";
+
+// Sample projects shown on the Portfolio page and the home page "Our Latest Projects" section.
+// These are illustrative examples only; none has a live link.
 export const projects = [
     {
         id: 1,
-        slug: "atal-optical-ecommerce",
-        title: "Atal Optical E-Commerce",
-        shortDesc: "E-commerce platform similar to Lenskart",
-        image: "https://images.unsplash.com/photo-1512436991641-6745cdb1723f",
+        slug: "boutique-hotel-booking-platform",
+        title: "Boutique Hotel Booking Platform",
+        shortDesc: "Room booking and guest management system",
+        image: hotelImg,
         description:
-            "A complete eyewear e-commerce platform built with a scalable MERN architecture. The system includes customer, vendor, and admin dashboards allowing full management of products, orders, and users. Customers can browse frames, lenses, and accessories while vendors manage inventory and pricing through a dedicated panel.",
-        client: "Atal Optical",
+            "A direct booking platform for a group of boutique hotels. Guests can check room availability, compare rates, and book securely, while hotel staff manage rooms, pricing, reservations, and guest requests from a single dashboard.",
+        client: "Sample Client",
         featured: true,
-        technologies: ["React", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
+        technologies: ["React", "Node.js", "Express.js", "MongoDB", "Stripe"],
         whyTech: [
-            "React for building scalable and reusable UI components",
-            "Node.js and Express.js for fast REST API development",
-            "MongoDB for flexible product and order data storage",
-            "Tailwind CSS for modern and responsive UI design"
+            "React for a fast, app-like booking experience",
+            "Node.js and Express.js for real-time room availability APIs",
+            "MongoDB for flexible room, rate, and reservation data",
+            "Stripe for secure deposits and payments"
         ],
         specifications: [
-            "Role-based authentication (Admin, Vendor, Customer)",
-            "Product catalog and inventory management",
-            "Secure checkout and payment gateway integration",
-            "Order tracking system",
-            "Admin dashboard analytics",
+            "Room search with live availability calendar",
+            "Seasonal pricing and promo codes",
+            "Front desk and admin dashboards",
+            "Email booking confirmations and reminders",
+            "Occupancy and revenue reports",
             "Mobile responsive design"
         ],
-        liveLink: "https://ataloptical.org",
+        liveLink: "",
     },
 
     {
         id: 2,
-        slug: "real-estate-listing-platform",
-        title: "Real Estate Listing Platform",
-        shortDesc: "Property listing and booking platform",
-        image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa",
+        slug: "healthcare-clinic-portal",
+        title: "Healthcare Clinic Portal",
+        shortDesc: "Patient appointments and records portal",
+        image: clinicImg,
         description:
-            "A full-featured real estate platform where property owners and agents can list properties while users can browse, filter, and inquire about listings. The platform includes advanced search filters, property galleries, and an admin dashboard to manage listings and inquiries.",
-        client: "UrbanNest Realty",
+            "A patient portal for a group of outpatient clinics. Patients can book appointments, fill in intake forms online, and view visit summaries, while clinic staff manage schedules, doctors, and patient communication through a secure admin panel.",
+        client: "Sample Client",
         featured: true,
-        technologies: ["React", "Node.js", "Express.js", "MongoDB", "Cloudinary", "Tailwind CSS"],
+        technologies: ["React", "Node.js", "PostgreSQL", "Tailwind CSS"],
         whyTech: [
-            "React enables fast dynamic rendering of property listings",
-            "Node.js handles high traffic API requests efficiently",
-            "MongoDB stores flexible property metadata",
-            "Cloudinary manages optimized property images"
+            "React for an accessible, easy-to-use patient interface",
+            "Node.js for secure appointment and records APIs",
+            "PostgreSQL for reliable relational patient data",
+            "Tailwind CSS for a clean, consistent UI"
         ],
         specifications: [
-            "Property listing with image gallery",
-            "Advanced property search filters (location, price, type)",
-            "Agent and owner account management",
-            "Inquiry and contact system",
-            "Admin dashboard for listing approval",
-            "Responsive UI optimized for mobile property browsing"
+            "Online appointment booking by doctor and location",
+            "Digital intake and consent forms",
+            "Role-based access for patients, doctors, and staff",
+            "Appointment reminders and notifications",
+            "Admin dashboard with daily schedules",
+            "Responsive design for mobile and desktop"
         ],
         liveLink: "",
     },
 
     {
         id: 3,
-        slug: "restaurant-ordering-system",
-        title: "Restaurant Online Ordering System",
-        shortDesc: "Online food ordering and restaurant management system",
-        image: "https://images.unsplash.com/photo-1504674900247-0877df9cc836",
+        slug: "home-services-marketplace",
+        title: "Home Services Marketplace",
+        shortDesc: "Platform connecting homeowners with local pros",
+        image: homeServicesImg,
         description:
-            "A modern restaurant ordering platform that allows customers to browse menus, place orders, and track delivery status. Restaurant owners can manage menus, orders, and customer data through an admin panel while analytics provide insights into sales performance.",
-        client: "Spice Garden Restaurant",
+            "A marketplace where homeowners can find, compare, and book local service professionals such as plumbers, electricians, and cleaners. Providers manage their profiles, availability, and quotes, and customers can leave reviews after each job.",
+        client: "Sample Client",
         featured: true,
-        technologies: ["React", "Node.js", "Express.js", "MongoDB", "Stripe", "Tailwind CSS"],
+        technologies: ["Next.js", "Node.js", "MongoDB", "Google Maps API", "Tailwind CSS"],
         whyTech: [
-            "React for interactive menu browsing experience",
-            "Node.js APIs handle order processing efficiently",
-            "MongoDB stores menu items and order history",
-            "Stripe integration for secure online payments"
+            "Next.js for SEO-friendly service and location pages",
+            "Node.js APIs for bookings, quotes, and messaging",
+            "MongoDB for flexible provider and job data",
+            "Google Maps API for location-based search"
         ],
         specifications: [
-            "Dynamic menu management",
-            "Online food ordering and checkout",
-            "Payment gateway integration",
-            "Order tracking and notifications",
-            "Restaurant dashboard for order management",
-            "Customer order history"
+            "Search providers by service and location",
+            "Quote requests and online booking",
+            "Provider profiles with ratings and reviews",
+            "In-app messaging between customers and providers",
+            "Admin panel for provider verification",
+            "Mobile responsive design"
         ],
         liveLink: "",
     },
 
     {
         id: 4,
-        slug: "portfolio-website",
-        title: "Portfolio Website",
-        shortDesc: "Personal portfolio site",
-        image: "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d",
+        slug: "furniture-ecommerce-store",
+        title: "Furniture E-Commerce Store",
+        shortDesc: "Online furniture and home decor store",
+        image: furnitureImg,
         description:
-            "A modern developer portfolio website designed to showcase projects, technical skills, and services. The website focuses on performance, SEO optimization, and clean UI to provide a professional online presence.",
-        client: "Personal",
+            "An online store for a furniture and home decor brand, with product pages for sofas, tables, lighting, and decor. Customers can filter by room, style, and price, and the owner manages products, inventory, orders, and delivery slots from an admin dashboard.",
+        client: "Sample Client",
         featured: false,
-        technologies: ["React", "Tailwind CSS"],
+        technologies: ["React", "Node.js", "Express.js", "MongoDB", "Stripe"],
         whyTech: [
-            "React for component-based architecture",
-            "Tailwind CSS for fast UI styling",
-            "Optimized structure for SEO and performance"
+            "React for fast product browsing and checkout",
+            "Node.js and Express.js for order and inventory APIs",
+            "MongoDB for product catalog and order history",
+            "Stripe for secure online payments"
         ],
         specifications: [
-            "Responsive design for all devices",
-            "Project showcase with dynamic routing",
-            "SEO optimized structure",
-            "Smooth animations and transitions"
+            "Product catalog with room, style, and price filters",
+            "Delivery slot booking at checkout",
+            "Secure checkout and payment integration",
+            "Order tracking and email notifications",
+            "Admin dashboard with sales reports",
+            "SEO optimized product pages"
         ],
         liveLink: "",
     },

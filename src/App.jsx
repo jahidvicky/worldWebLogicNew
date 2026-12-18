@@ -6,7 +6,7 @@ import Header from "./components/Header";
 
 /* ========= PAGES ========= */
 import Home from "./pages/Home";
-import WhoWeAre from "./pages/about/whoWeAre";
+import WhoWeAre from "./pages/about/WhoWeAre";
 
 /* ========= SERVICES ========= */
 import ContactUs from "./pages/ContactUs";
@@ -15,7 +15,7 @@ import ProjectDetails from "./pages/ProjectDetails";
 import Projects from "./pages/Project";
 import TopInfoBar from "./components/TopInfoBar";
 
-import Seo from "./pages/services/Seo";
+import Seo from "./pages/services/SEO";
 import WebDesign from "./pages/services/WebDesign";
 import WebDevelopment from "./pages/services/WebDevelopment";
 import AppDevelopment from "./pages/services/AppDevelopment";
@@ -749,4 +749,4 @@ function App() {
   );
 }
 
-export default App;
+export default App;

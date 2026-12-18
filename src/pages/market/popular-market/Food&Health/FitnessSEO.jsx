@@ -12,11 +12,11 @@ import {
     FaSeedling
 } from "react-icons/fa";
 
-import HeroImg from "../../../../assets/services/FitnessSeo/banner.jpg";
-import SeoImg from "../../../../assets/services/FitnessSeo/img1.avif";
-import LocalImg from "../../../../assets/services/FitnessSeo/img2.avif";
-import OrdersImg from "../../../../assets/services/FitnessSeo/img3.jpg";
-import OrdersImg2 from "../../../../assets/services/FitnessSeo/img4.avif";
+import HeroImg from "../../../../assets/services/FitnessSEO/banner.jpg";
+import SeoImg from "../../../../assets/services/FitnessSEO/img1.avif";
+import LocalImg from "../../../../assets/services/FitnessSEO/img2.avif";
+import OrdersImg from "../../../../assets/services/FitnessSEO/img3.jpg";
+import OrdersImg2 from "../../../../assets/services/FitnessSEO/img4.avif";
 
 export default function FitnessSEO() {
 
@@ -1071,4 +1071,4 @@ export default function FitnessSEO() {
             </section>
         </div>
     );
-}
+}

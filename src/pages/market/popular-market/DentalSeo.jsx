@@ -10,8 +10,8 @@ import {
  FaClock, FaAward,
 } from "react-icons/fa";
 import { NavLink } from "react-router-dom";
-import Banner from "../../../assets/market/dentalSeo/banner.avif";
-import Img from "../../../assets/market/dentalSeo/img.avif";
+import Banner from "../../../assets/market/dentalseo/banner.avif";
+import Img from "../../../assets/market/dentalseo/img.avif";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -416,4 +416,4 @@ export default function DentalSeo() {
 
     </div>
   );
-}
+}

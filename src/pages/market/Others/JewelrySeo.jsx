@@ -12,10 +12,10 @@ import {
     FaCheckCircle
 } from "react-icons/fa";
 
-import HeroImg from "../../../assets/market/jewelrySEO/banner.jpg";
-import SeoImg from "../../../assets/market/jewelrySEO/img1.jpg";
-import LocalImg from "../../../assets/market/jewelrySEO/img2.jpg";
-import Card from "../../../assets/market/jewelrySEO/card.jpg";
+import HeroImg from "../../../assets/market/jewelrySeo/banner.jpg";
+import SeoImg from "../../../assets/market/jewelrySeo/img1.jpg";
+import LocalImg from "../../../assets/market/jewelrySeo/img2.jpg";
+import Card from "../../../assets/market/jewelrySeo/card.jpg";
 
 export default function JewelrySEO() {
     const [activeFaq, setActiveFaq] = useState(null);

@@ -18,7 +18,7 @@ import Img from "../../../assets/services/aeo/img.jpg";
 import Card1 from "../../../assets/services/aeo/card1.avif";
 import Card2 from "../../../assets/services/aeo/card2.avif";
 import Card3 from "../../../assets/services/aeo/card3.avif";
-import Card4 from "../../../assets/services/aeo/card4.JPG";
+import Card4 from "../../../assets/services/aeo/card4.jpg";
 import Card5 from "../../../assets/services/aeo/card5.avif";
 import Card6 from "../../../assets/services/aeo/card6.avif";
 import { NavLink } from "react-router-dom";

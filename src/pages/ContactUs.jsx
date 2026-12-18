@@ -1,7 +1,6 @@
 import { useRef, useState } from "react";
 import { FaLocationDot } from "react-icons/fa6";
 import {
-  FaPhoneAlt,
   FaEnvelope,
   FaFacebookF,
   FaInstagram,
@@ -275,7 +274,7 @@ export default function ContactUs() {
 
           <div className="h-[500px] w-full">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.4679426712655!2d77.37659797429282!3d28.615734284845466!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce5d9b356b8ed%3A0x49adf36c8f202317!2sWorld%20WebLogic!5e0!3m2!1sen!2sin!4v1770200835800!5m2!1sen!2sin"
+              src="https://maps.google.com/maps?q=123+Market+Street,+San+Francisco,+CA+94105&z=15&output=embed"
               width="100%"
               height="100%"
               style={{ border: 0 }}
@@ -307,27 +306,15 @@ export default function ContactUs() {
             <div className="flex items-start gap-3">
               <FaLocationDot className="text-[#25baff] text-lg mt-1" />
               <a
-                href="https://www.google.com/maps?q=World+WebLogic,+1st+Floor,+Office+2,+B-108,+B+Block,+Sector+63,+Noida,+Uttar+Pradesh+201309"
+                href="https://www.google.com/maps?q=123+Market+Street,+San+Francisco,+CA+94105"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-[#25baff] transition leading-relaxed"
               >
-                B 108, Sector 63,
+                123 Market Street, Suite 400,
                 <br />
-                Noida – 201301
+                San Francisco, CA 94105, USA
               </a>
-            </div>
-
-            <div className="flex items-start gap-3">
-              <FaPhoneAlt className="text-[#25baff] text-lg mt-1" />
-              <div>
-                <a href="tel:+911204545733" className="hover:text-[#25baff] block transition">
-                  +91 120 454 5733
-                </a>
-                <a href="tel:+918505837801" className="hover:text-[#25baff] block transition">
-                  +91 85058 37801
-                </a>
-              </div>
             </div>
 
             <div className="flex items-start gap-3">
@@ -356,4 +343,4 @@ export default function ContactUs() {
 
     </div>
   );
-}
+}

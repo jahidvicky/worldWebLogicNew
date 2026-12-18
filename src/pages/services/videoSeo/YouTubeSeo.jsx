@@ -11,17 +11,17 @@ import { GiCrystalGrowth } from "react-icons/gi";
 import { MdContentPasteSearch } from "react-icons/md";
 
 import Banner from "../../../assets/services/youtubeSeo/banner.jpg";
-import Img1 from "../../../assets/services/youtubeseo/img1.avif";
-import Img2 from "../../../assets/services/youtubeseo/img2.avif";
-import Img3 from "../../../assets/services/youtubeseo/img3.avif";
-import Img4 from "../../../assets/services/youtubeseo/img4.avif";
-import Img5 from "../../../assets/services/youtubeseo/img5.avif";
-import Img6 from "../../../assets/services/youtubeseo/img6.avif";
-import Img7 from "../../../assets/services/youtubeseo/img7.avif";
-import Img8 from "../../../assets/services/youtubeseo/img8.avif";
-import Img9 from "../../../assets/services/youtubeseo/img9.avif";
-import Img10 from "../../../assets/services/youtubeseo/img10.avif";
-import Img11 from "../../../assets/services/youtubeseo/img11.avif";
+import Img1 from "../../../assets/services/youtubeSeo/img1.avif";
+import Img2 from "../../../assets/services/youtubeSeo/img2.avif";
+import Img3 from "../../../assets/services/youtubeSeo/img3.avif";
+import Img4 from "../../../assets/services/youtubeSeo/img4.avif";
+import Img5 from "../../../assets/services/youtubeSeo/img5.avif";
+import Img6 from "../../../assets/services/youtubeSeo/img6.avif";
+import Img7 from "../../../assets/services/youtubeSeo/img7.avif";
+import Img8 from "../../../assets/services/youtubeSeo/img8.avif";
+import Img9 from "../../../assets/services/youtubeSeo/img9.avif";
+import Img10 from "../../../assets/services/youtubeSeo/img10.avif";
+import Img11 from "../../../assets/services/youtubeSeo/img11.avif";
 import { NavLink } from "react-router-dom";
 
 gsap.registerPlugin(ScrollTrigger);

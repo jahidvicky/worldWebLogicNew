@@ -19,7 +19,7 @@ import { IoShieldCheckmark } from "react-icons/io5";
 
 
 import Banner from "../../../assets/services/orm/ORM-banner.jpg";
-import ShopifyImg from "../../../assets/services/ecommerce/shopify/shopify.avif";
+import ShopifyImg from "../../../assets/services/ecommerce/Shopify/shopify.avif";
 import Shopping from "../../../assets/services/ecommerce/Shopify/shopping.avif";
 import Img1 from "../../../assets/services/ecommerce/Shopify/img1.avif";
 import Img2 from "../../../assets/services/ecommerce/Shopify/img2.avif";
