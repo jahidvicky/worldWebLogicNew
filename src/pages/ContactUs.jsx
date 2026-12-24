@@ -9,6 +9,7 @@ import {
 import image from "../assets/building.jpg";
 import API from "../api/API";
 import Swal from "sweetalert2";
+import OfficeTour from "../components/OfficeTour";
 
 // Shared classes so every field (including browser-autofilled ones) stays
 // dark-themed, keeps white text, and shows the floating label correctly.
@@ -340,6 +341,10 @@ export default function ContactUs() {
         </div>
 
       </section>
+
+      {/* 3D OFFICE TOUR */}
+
+      <OfficeTour />
 
     </div>
   );

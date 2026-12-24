@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Digital WebGuider office tour</title>
+<link rel="stylesheet" href="tour.css">
+  <script defer src="./tour.js"></script>
+</head>
+<body>
+<div id="scene" role="img" aria-label="3D cartoon view of the Digital WebGuider office"></div>
+
+<div id="intro">
+  <img src="logo.png" alt="Digital WebGuider" width="700" height="301">
+  <p>Take a 3D walk through our office.</p>
+  <button id="start" class="main">Start Tour</button>
+</div>
+
+<div id="controls" hidden>
+  <div class="views" role="group" aria-label="View">
+    <button id="walk" aria-pressed="true">Walk</button>
+    <button id="top" aria-pressed="false">Top view</button>
+  </div>
+  <div class="side">
+    <a id="contact" class="main" target="_top" hidden>Contact us</a>
+    <button id="full" hidden>Full screen</button>
+  </div>
+  <nav id="rooms" aria-label="Go to a room"></nav>
+  <div id="pad" role="group" aria-label="Move">
+    <button data-move="0,1" class="up" aria-label="Move forward"><svg viewBox="0 0 24 24"><path d="M12 5l7 9H5z"/></svg></button>
+    <button data-move="-1,0" class="left" aria-label="Move left"><svg viewBox="0 0 24 24"><path d="M5 12l9-7v14z"/></svg></button>
+    <button data-move="1,0" class="right" aria-label="Move right"><svg viewBox="0 0 24 24"><path d="M19 12l-9 7V5z"/></svg></button>
+    <button data-move="0,-1" class="down" aria-label="Move back"><svg viewBox="0 0 24 24"><path d="M12 19l-7-9h14z"/></svg></button>
+  </div>
+  <p id="hint"></p>
+</div>
+<script src="settings.js"></script>
+</body>
+</html>
